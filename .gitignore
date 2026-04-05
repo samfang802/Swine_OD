@@ -1,0 +1,15 @@
+# Data and weights
+data/
+yolo8x/
+*.pt
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Notebooks
+.ipynb_checkpoints

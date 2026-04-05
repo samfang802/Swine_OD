@@ -1,0 +1,10 @@
+ultralytics
+wandb
+opencv-python
+matplotlib
+pandas
+torch
+torchvision
+numpy
+tqdm
+pyyaml

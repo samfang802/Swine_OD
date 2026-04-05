@@ -1,0 +1,5 @@
+path: ./data/train
+train: images # Point to image directory
+val: images   # YOLO automatically looks for the 'labels' directory in the same parent folder
+names:
+  0: swine
